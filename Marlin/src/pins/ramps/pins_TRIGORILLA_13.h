@@ -34,6 +34,7 @@
 #define E1_DIR_PIN                            -1
 #define E1_ENABLE_PIN                         -1
 #define E1_CS_PIN                             -1
+#define SERVO0_PIN                           11 // Servo pin for Z Servo Probe
 
 #define FAN2_PIN                               9
 

@@ -36,10 +36,10 @@
 #define E1_CS_PIN                             -1
 #define SERVO0_PIN                           11 // Servo pin for Z Servo Probe
 
-#define FAN2_PIN                               9
+#define FAN0_PIN                               9
 
 #ifndef E0_AUTO_FAN_PIN
-  #define E0_AUTO_FAN_PIN                      9
+  #define E0_AUTO_FAN_PIN                      44
 #endif
 
 #include "pins_RAMPS_13.h" // ... RAMPS
